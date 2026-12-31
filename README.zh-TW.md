@@ -82,7 +82,9 @@
 
 ## 授權
 
-這個 repo 目前還沒有授權條款。你可以閱讀程式碼；如果想拿去使用，請[先詢問](https://github.com/ianlkl11234s/mini-taiwan-learning-project/issues)。資料依各來源的規定使用。
+程式碼採用 [MIT 授權](LICENSE)，你可以自由使用和修改。
+
+**MIT 授權不包含資料。** 各來源有自己的規定。
 
 ---
 

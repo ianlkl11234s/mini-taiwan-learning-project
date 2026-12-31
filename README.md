@@ -48,6 +48,10 @@ That idea later grew into [Mini Taiwan Pulse](https://github.com/ianlkl11234s/mi
 
 Each track is a line on the map, and each station has a position along that line. For every moment, the site looks up which two stations a train is between and places it on the track in proportion to the time passed.
 
+- **Each rail system has its own engine.** Metro, high-speed rail, Taiwan Railway and light rail use different timetables, so each one has its own rules for finding a train. See the [`engines`](src/engines/) folder.
+- **A loop has no last stop.** Kaohsiung's light rail starts and ends at the same station. We store that station twice, at the start and at the end of the line, so trains don't jump back.
+- **Trains can meet on one track.** When two services on the Tamsui–Xinyi line are at the same place, the map moves them slightly apart so that you can see both.
+
 To read more, see the [technical guide](docs/TECHNICAL.md) (in Chinese). It covers data formats, train animation and each rail system.
 
 ## Run it on your computer
